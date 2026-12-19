@@ -1,9 +1,4 @@
-#EXTM3U x-tvg-url="http://epg.one/epg.xml.gz"
-#EXTINF:-1 group-title="ИНФО" tvg-id="no_epg" tvg-logo="https://i.oneme.ru/i?r=BUFxtygYfQ8hp8NJRyp5v4T3BETEMryXrGR8SxN1_PhIjoN5Z7OJPNCp2T4FjvoZWV_ZERglfk28EMHJ5iHH4Lkh&fn=w_1440",Ещё больше листов t.me/iedem_tv_Ukraine
-https://v.mover.uz/1LGh1Tef_h.mp4
-#EXTINF:-1 group-title="ИНФО" tvg-id="no_epg" tvg-logo="https://i.oneme.ru/i?r=BUFxtygYfQ8hp8NJRyp5v4T3BETEMryXrGR8SxN1_PhIjoN5Z7OJPNCp2T4FjvoZWV_ZERglfk28EMHJ5iHH4Lkh&fn=w_1440",Ещё больше листов t.me/iedem_tv_Ukraine
-http://v.mover.uz/1LGh1Tef_h.mp4
-
+#EXTM3U
 #EXTINF:0 tvg-rec="0",Первый канал UHD
 #EXTGRP:Общие
 http://a44f6a3d.cbilant.com/iptv/Z9LPP8ZWL9WCSR/19241/index.m3u8
